@@ -25,9 +25,9 @@ until you export a file yourself.
 
 ![Move report: state moved from localhost:3000 to localhost:5173 and verified per store](docs/browser-test/chromium-panel-move-report.png)
 
-Demo video (92 seconds, real footage): attached to the
-[latest release](https://github.com/NeonKern3l/OriginPorter/releases/latest)
-as `originporter-demo.mp4`.
+https://github.com/user-attachments/assets/c0801e41-c393-4342-aeee-1aebedac8f7e
+
+Demo video (92 seconds, real footage).
 
 ## The short version
 

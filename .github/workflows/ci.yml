@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node test/run.js
+      - run: node scripts/audit.js
+      - run: node scripts/build.js
+      - name: Verify dist manifests exist and parse
+        run: |
+          node -e "const fs=require('fs'); for (const p of ['dist/chromium/manifest.json','dist/firefox/manifest.json']) { JSON.parse(fs.readFileSync(p,'utf8')); console.log(p+' ok'); }"

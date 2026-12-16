@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>OriginPorter panel</title>
+<link rel="stylesheet" href="ui.css">
+</head>
+<body class="panel">
+<div class="layout">
+  <section class="card stack" aria-label="Snapshots">
+    <div class="row spread">
+      <h1>OriginPorter</h1>
+      <button id="importButton">Import</button>
+      <input type="file" id="importFile" accept=".originporter,application/json" hidden>
+    </div>
+    <div class="muted">Snapshot, diff, and restore everything an origin owns. Drop a snapshot file anywhere to import.</div>
+    <div class="stack" id="snapshotList"></div>
+    <div class="status" id="listStatus" role="status"></div>
+    <div class="stack" id="grants"></div>
+  </section>
+  <main class="card stack" id="detail" aria-label="Snapshot detail"></main>
+</div>
+<div class="footer muted">Keys: s snapshot site tab, d diff, m move, e export, r restore, arrows pick snapshot, Esc back.</div>
+<script src="../lib/browser-api.js"></script>
+<script src="../lib/serializer.js"></script>
+<script src="../lib/core.js"></script>
+<script src="../lib/extension.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

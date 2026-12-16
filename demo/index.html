@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Notes demo</title>
+<style>
+  body { font: 15px/1.5 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; margin: 40px auto; max-width: 640px; padding: 0 20px; color: #111827; background: #f5f7fa; }
+  .card { background: #fff; border: 1px solid #d8dee7; border-radius: 12px; padding: 20px; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  .muted { color: #5b6675; }
+  li { margin: 8px 0; }
+  button { font: inherit; border: 1px solid #d8dee7; background: #fff; border-radius: 8px; padding: 8px 14px; cursor: pointer; }
+  button.primary { background: #1d4ed8; border-color: #1d4ed8; color: #fff; font-weight: 600; }
+  input { font: inherit; border: 1px solid #d8dee7; border-radius: 8px; padding: 8px 10px; width: 70%; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Notes</h1>
+  <div class="muted" id="origin"></div>
+  <p id="session"></p>
+  <ul id="notes"></ul>
+  <p>
+    <input id="newNote" placeholder="Write a note">
+    <button class="primary" id="add">Add note</button>
+  </p>
+  <p>
+    <button id="seed">Seed demo state</button>
+    <button id="wipe">Wipe state</button>
+  </p>
+  <p class="muted" id="state"></p>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

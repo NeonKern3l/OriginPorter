@@ -1,0 +1,32 @@
+# Build output. Rebuilt by: node scripts/build.js
+# dist is generated from src + manifest.json, never edited by hand,
+# so it stays out of git. Release zips are built from it.
+dist/
+
+# Dependencies and local tooling
+node_modules/
+.npm/
+
+# Demo video production. The finished demo ships as a GitHub
+# release asset, not in git history. Raw frames, browser profiles,
+# and HyperFrames render intermediates are hundreds of MB.
+demo/hyperframes/
+demo/*.mp4
+demo/*.srt
+
+# Snapshot files can contain live session material. Never commit one,
+# redacted or not. This rule is a safety net, not a suggestion.
+*.originporter
+
+# Superseded rendered screenshots. Real browser shots live in
+# docs/browser-test/ and are the ones the README uses.
+docs/screenshot-*.png
+
+# Browser test profiles and local state
+*.xpi
+.originporter-profile*/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.log

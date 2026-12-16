@@ -1,0 +1,34 @@
+{
+  "bugs": {
+    "url": "https://github.com/NeonKern3l/OriginPorter/issues"
+  },
+  "description": "Snapshot, diff, and restore everything an origin owns. Zero network calls.",
+  "engines": {
+    "node": ">=18"
+  },
+  "homepage": "https://github.com/NeonKern3l/OriginPorter",
+  "keywords": [
+    "browser-extension",
+    "localstorage",
+    "indexeddb",
+    "cookies",
+    "opfs",
+    "cache-storage",
+    "local-first",
+    "pwa",
+    "devtools"
+  ],
+  "license": "MIT",
+  "name": "originporter",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NeonKern3l/OriginPorter.git"
+  },
+  "scripts": {
+    "audit": "node scripts/audit.js",
+    "build": "node scripts/build.js",
+    "test": "node test/run.js"
+  },
+  "version": "1.0.0"
+}

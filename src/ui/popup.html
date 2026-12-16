@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>OriginPorter</title>
+<link rel="stylesheet" href="ui.css">
+</head>
+<body class="popup">
+<div class="stack">
+  <div>
+    <div class="origin mono" id="origin">Reading tab</div>
+    <div class="muted" id="lastSnapshot"></div>
+  </div>
+  <button class="primary" id="snapshot">Snapshot this origin</button>
+  <button id="restoreLast" hidden>Restore last snapshot</button>
+  <div class="status" id="status" role="status"></div>
+  <div>
+    <button class="quiet" id="openPanel">Open panel</button>
+  </div>
+</div>
+<script src="../lib/browser-api.js"></script>
+<script src="../lib/serializer.js"></script>
+<script src="../lib/core.js"></script>
+<script src="../lib/extension.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>
